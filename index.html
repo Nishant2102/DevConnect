@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DevConnect</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body><main><header><small>DEVCONNECT / LOCAL DIRECTORY</small><h1>Developer contacts</h1>
+<p>Keep a shortlist of public GitHub profiles and find collaborators by skill. Entries stay in this browser.</p></header>
+<form><div class="grid"><label>GitHub username<input name="login" required maxlength="39" pattern="[A-Za-z0-9][A-Za-z0-9\-]{0,38}" placeholder="Nishant2102"></label>
+<label>Skills<input name="skills" required maxlength="100" placeholder="Java, Python"></label></div>
+<br><button>Save profile</button></form>
+<label>Filter by username or skill<input id="search" type="search" placeholder="Search saved profiles"></label>
+<p id="status" role="status"></p><div id="results"></div></main></body></html>
